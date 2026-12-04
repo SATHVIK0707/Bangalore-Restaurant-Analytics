@@ -33,7 +33,7 @@ The Bangalore restaurant dataset includes fields such as restaurant name and loc
 The cleaned Power BI dataset contains 12,481 unique restaurant records.
 
 Repository Structure
-text
+```text
 Bangalore-Restaurant-Analytics/
 ├── Dashboard/
 │   └── Bangalore_Restaurant_Analytics.pbix
@@ -47,6 +47,7 @@ Bangalore-Restaurant-Analytics/
 ├── sql/
 │   └── Bangalore_Restaurant_Analytics_SQL.sql
 └── README.md
+```
 Power BI Dashboard
 
 The report includes:
